@@ -53,6 +53,8 @@ ROLE_LOCALS = {
     "hello", "hi", "contact", "team", "office", "careers", "jobs", "hr", "recruiting",
     "marketing", "press", "media", "pr", "legal", "privacy", "security", "abuse",
     "postmaster", "webmaster", "hostmaster", "notifications", "alerts", "orders",
+    "post", "firmapost", "hei", "hallo", "kontakt", "salg", "faktura", "kundeservice",
+    "personvern", "dpo", "dataprotectionofficer", "gdpr", "compliance", "enquiries",
 }
 
 MX_PROVIDERS = (
