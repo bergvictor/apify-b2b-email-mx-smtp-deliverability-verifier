@@ -1,0 +1,47 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "email": { "type": "string" },
+      "domain": { "type": "string" },
+      "status": { "type": "string" },
+      "deliverabilityScore": { "type": "integer" },
+      "mailProvider": { "type": ["string", "null"] },
+      "mxValid": { "type": "boolean" },
+      "mxRecords": { "type": "array", "items": { "type": "string" } },
+      "hasSpf": { "type": "boolean" },
+      "hasDmarc": { "type": "boolean" },
+      "dmarcPolicy": { "type": ["string", "null"] },
+      "isBusinessEmail": { "type": "boolean" },
+      "isFreeProvider": { "type": "boolean" },
+      "isRoleAccount": { "type": "boolean" },
+      "isDisposable": { "type": "boolean" },
+      "suggestedFix": { "type": ["string", "null"] },
+      "riskFlags": { "type": "array", "items": { "type": "string" } }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Verified B2B Emails",
+      "transformation": {
+        "fields": ["email", "status", "deliverabilityScore", "mailProvider", "mxValid", "hasSpf", "hasDmarc", "isBusinessEmail", "isRoleAccount", "suggestedFix"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "email": { "label": "Email", "format": "text" },
+          "status": { "label": "Status", "format": "text" },
+          "deliverabilityScore": { "label": "Score (0-100)", "format": "number" },
+          "mailProvider": { "label": "Mail Provider / Gateway", "format": "text" },
+          "mxValid": { "label": "MX OK", "format": "boolean" },
+          "hasSpf": { "label": "SPF", "format": "boolean" },
+          "hasDmarc": { "label": "DMARC", "format": "boolean" },
+          "isBusinessEmail": { "label": "B2B", "format": "boolean" },
+          "isRoleAccount": { "label": "Role", "format": "boolean" },
+          "suggestedFix": { "label": "Typo Fix", "format": "text" }
+        }
+      }
+    }
+  }
+}

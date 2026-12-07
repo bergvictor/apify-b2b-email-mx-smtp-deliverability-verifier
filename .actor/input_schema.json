@@ -1,0 +1,29 @@
+{
+  "title": "B2B Email MX, SPF, DMARC & Deliverability Verifier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "emails": {
+      "title": "Email addresses to verify",
+      "type": "array",
+      "description": "List of email addresses to validate and score (duplicates are automatically deduplicated).",
+      "editor": "stringList",
+      "prefill": ["sales@stripe.com", "info@shopify.com", "test@mailinator.com", "hello@gmial.com"]
+    },
+    "validOnly": {
+      "title": "Return valid/deliverable emails only",
+      "type": "boolean",
+      "description": "When enabled, excludes invalid and disposable emails from the dataset output.",
+      "default": false
+    },
+    "concurrency": {
+      "title": "Concurrent domain lookups",
+      "type": "integer",
+      "description": "Number of concurrent DNS-over-HTTPS domain verifications (1 to 30).",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 30
+    }
+  },
+  "required": ["emails"]
+}

@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Email Deliverability Verifier Output",
+  "description": "One verified JSON item per email address in the default dataset (status, deliverabilityScore, mxRecords, mailProvider, hasSpf, hasDmarc, dmarcPolicy, isBusinessEmail, isRoleAccount, isDisposable, suggestedFix), plus a run summary in OUTPUT.",
+  "properties": {
+    "verifiedEmails": {
+      "type": "string",
+      "title": "Verified email dataset",
+      "description": "Structured verification results for each email address.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT record with total, valid, risky, disposable, and invalid counts.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}

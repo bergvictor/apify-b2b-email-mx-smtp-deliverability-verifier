@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-email-mx-smtp-deliverability-verifier",
+  "title": "B2B Email Verifier: MX, SPF, DMARC, Provider & Disposable Check (MCP)",
+  "description": "Fast zero-proxy B2B email deliverability verifier for n8n, Make, Clay, and AI MCP agents. Validates syntax, typos, disposable domains, role accounts, live DNS MX/SPF/DMARC records, and detects Google Workspace, Microsoft 365, Proofpoint, and Mimecast at $0.003/email.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
