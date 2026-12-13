@@ -72,4 +72,5 @@ Content-Type: application/json
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
-- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & 5 importable n8n JSON templates for all 9 Actors.
+- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors.
+- [10 Free Live Browser Checkers](https://vimplement-tools.pages.dev) — Zero-signup live checkers across all vimplement data tools.
