@@ -1,5 +1,8 @@
 # B2B Email Verifier: MX, SPF, DMARC, Provider & Disposable Check (n8n / Clay / MCP)
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/4eS5W2towug/maxresdefault.jpg)](https://youtu.be/4eS5W2towug)
+> **Watch the live walkthrough:** [B2B Email MX, SPF, DMARC & Gateway Verifier API ($3/1k | n8n + Clay + MCP Demo)](https://youtu.be/4eS5W2towug)
+
 > **Try 1 email check free in your browser (100% browser DoH, zero signup):** https://vimplement-tools.pages.dev/email-mx-checker/
 
 Ultra-fast, zero-proxy **B2B email deliverability and domain hygiene verifier** built for cold email pipelines, CRM cleanup, **n8n / Make / Clay workflows**, and **Model Context Protocol (MCP)** AI sales agents. Clean 1,000 leads in seconds for **`$3.00` flat** (no monthly subscription).
